@@ -4,6 +4,11 @@ Demo funcional e interactiva del Sistema VB para una playa de estacionamiento: c
 
 **Demo en línea:** https://raveholding.github.io/SVBEstacionamientoDemo/
 
+## V27.45 · estética Vincular Business (29/11/2026)
+- **Barra lateral en secciones** con íconos de color, igual que el resto de las demos de Vincular Business.
+- **«¿Qué querés hacer?»** arriba del Dashboard con botones grandes para las tareas de todos los días.
+- Capa de presentación en `tools/vb_capa.js` + `tools/vb_cfg.js` (se inyecta con `python3 tools/vb_capa.py index.html`). No cambia datos ni cálculos.
+
 ## Cómo usarla
 
 1. Descargá `index.html` (o cloná el repo).
