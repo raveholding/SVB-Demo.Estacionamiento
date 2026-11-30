@@ -4,6 +4,11 @@ Demo funcional e interactiva del Sistema VB para una playa de estacionamiento: c
 
 **Demo en línea:** https://raveholding.github.io/SVBEstacionamientoDemo/
 
+## V27.46 · cobros, legales de la web y venta fraccionada (30/11/2026)
+- **Aviso de transferencias:** cuando una venta o cobro entra por transferencia o QR, el sistema confirma **por voz** y con **notificación** que la plata ya impactó (botón «💸 Cobros» con el historial, voz y notificaciones activables y «Simular transferencia»). En la demo la acreditación es simulada; en el sistema del cliente se conecta con su cuenta de Mercado Pago u otra billetera.
+- Esta demo no tiene web de venta, así que no lleva pie fiscal ni botón de arrepentimiento.
+- Módulo común en `tools/vb_comercio.js` con la configuración `tools/vb_comercio_cfg.js`; se aplica con `python3 tools/vb_comercio.py index.html` (incluido en el armado).
+
 ## V27.45 · estética Vincular Business (29/11/2026)
 - **Barra lateral en secciones** con íconos de color, igual que el resto de las demos de Vincular Business.
 - **«¿Qué querés hacer?»** arriba del Dashboard con botones grandes para las tareas de todos los días.
