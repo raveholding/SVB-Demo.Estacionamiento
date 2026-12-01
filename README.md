@@ -2,7 +2,7 @@
 
 Demo funcional e interactiva del Sistema VB para una playa de estacionamiento: cocheras por hora, por día y mensuales, cuentas corrientes con hoteles (autos de huéspedes y colectivos de excursiones), subalquiler del lavadero y del taller, caja con cierre ciego, facturación ARCA simulada y contabilidad. Todo corre en el navegador desde un único archivo `index.html`, sin backend ni instalación. **Todos los datos son ficticios.**
 
-**Demo en línea:** https://raveholding.github.io/SVBEstacionamientoDemo/
+**Demo en línea:** https://raveholding.github.io/SVB-Demo.Estacionamiento/
 
 ## V27.46 · cobros, legales de la web y venta fraccionada (30/11/2026)
 - **Aviso de transferencias:** cuando una venta o cobro entra por transferencia o QR, el sistema confirma **por voz** y con **notificación** que la plata ya impactó (botón «💸 Cobros» con el historial, voz y notificaciones activables y «Simular transferencia»). En la demo la acreditación es simulada; en el sistema del cliente se conecta con su cuenta de Mercado Pago u otra billetera.
