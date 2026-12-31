@@ -27,7 +27,7 @@
    "purpose": "maskable"
   }
  ],
- "id": "./?app=sistema",
+ "id": "/?app=sistema&de=vb-demo-vb-demo-estacionamiento-v2",
  "name": "Estacionamiento Demo · Sistema",
  "short_name": "Estacionamiento",
  "description": "Sistema de gestión: ventas, caja, stock, clientes, reparto y seguridad.",
